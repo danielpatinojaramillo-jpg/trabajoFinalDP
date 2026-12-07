@@ -1,0 +1,103 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 0 15px;
+    background-color: #f4f4f4;
+    color: #222222;
+}
+
+h1 {
+    text-align: center;
+    font-size: 25px;
+}
+
+.seccion {
+    border: 1px solid #bbbbbb;
+    padding: 15px;
+    background-color: white;
+}
+
+h2 {
+    font-size: 19px;
+    color: #333333;
+    margin: 22px 0 10px;
+    padding-bottom: 5px;
+    border-bottom: 1px solid #dddddd;
+}
+
+form {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+input, select, button {
+    padding: 7px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    border: 1px solid #999999;
+}
+
+button {
+    background-color: #e8e8e8;
+    color: #222222;
+    cursor: pointer;
+}
+
+.consulta {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.consulta input { width: 150px; }
+
+.tabla { overflow-x: auto; }
+
+table {
+    width: 100%;
+    margin-top: 10px;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th, td {
+    border: 1px solid #aaaaaa;
+    padding: 8px;
+    text-align: left;
+}
+
+th { background-color: #e6e6e6; }
+
+#mensaje, #resultadoBusqueda, #mensajeLista { font-size: 14px; }
+
+#equiposRegistrados {
+    padding: 8px;
+    border: 1px solid #dddddd;
+    background-color: #fafafa;
+}
+
+#totalSolicitudes, #solicitudesAltas, #totalHoras, #costoTotal {
+    display: inline-block;
+    margin-right: 18px;
+}
+
+#costoTotal { font-weight: bold; }
+
+.prioridad-alta { color: #b00020; }
+.prioridad-media { color: #916300; }
+.prioridad-baja { color: #237443; }
+
+@media (max-width: 700px) {
+    form { grid-template-columns: 1fr; }
+    .consulta { align-items: flex-start; }
+    .consulta input, .consulta select { width: 100%; }
+}

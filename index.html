@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de mantenimiento</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <h1>Sistema de seguimiento de mantenimiento</h1>
+
+    <section class="seccion">
+        <h2>Nueva solicitud</h2>
+
+        <form id="formulario">
+            <div class="campo">
+                <label for="codigo">Código de la solicitud:</label>
+                <input id="codigo" type="text">
+            </div>
+
+            <div class="campo">
+                <label for="nombreEquipo">Nombre del equipo:</label>
+                <input id="nombreEquipo" type="text">
+            </div>
+
+            <div class="campo">
+                <label for="tipoEquipo">Tipo de equipo:</label>
+                <select id="tipoEquipo">
+                    <option value="">Seleccione</option>
+                    <option value="E01">E01 - Computador de escritorio</option>
+                    <option value="E02">E02 - Computador portátil</option>
+                    <option value="E03">E03 - Impresora</option>
+                    <option value="E04">E04 - Equipo de red</option>
+                    <option value="E05">E05 - Servidor</option>
+                </select>
+            </div>
+
+            <div class="campo">
+                <label for="horas">Horas estimadas:</label>
+                <input id="horas" type="number" step="any">
+            </div>
+
+            <div class="campo">
+                <label for="nivel">Nivel de afectación:</label>
+                <input id="nivel" type="number" step="any">
+            </div>
+
+            <div class="campo">
+                <button type="submit">Registrar solicitud</button>
+            </div>
+        </form>
+
+        <p id="mensaje"></p>
+
+        <h2>Consultar solicitudes</h2>
+
+        <div class="consulta">
+            <label for="filtroPrioridad">Prioridad:</label>
+            <select id="filtroPrioridad">
+                <option value="Todas">Todas</option>
+                <option value="Baja">Baja</option>
+                <option value="Media">Media</option>
+                <option value="Alta">Alta</option>
+            </select>
+
+            <label for="codigoBuscar">Buscar código:</label>
+            <input id="codigoBuscar" type="text">
+            <button id="buscar" type="button">Buscar</button>
+            <button id="mostrarTodas" type="button">Mostrar todas</button>
+        </div>
+
+        <p id="resultadoBusqueda"></p>
+
+        <div class="tabla">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Código</th>
+                        <th>Equipo</th>
+                        <th>Horas</th>
+                        <th>Prioridad</th>
+                        <th>Costo final</th>
+                    </tr>
+                </thead>
+                <tbody id="listaSolicitudes"></tbody>
+            </table>
+        </div>
+
+        <p id="mensajeLista"></p>
+
+        <h2>Equipos registrados</h2>
+        <p id="equiposRegistrados">No hay equipos registrados.</p>
+
+        <h2>Resumen general</h2>
+        <p id="totalSolicitudes">Solicitudes: 0</p>
+        <p id="solicitudesAltas">Prioridad alta: 0</p>
+        <p id="totalHoras">Horas estimadas: 0</p>
+        <p id="costoTotal">Costo total estimado: $0</p>
+        <button id="limpiarRegistros" type="button">Limpiar registros</button>
+    </section>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
